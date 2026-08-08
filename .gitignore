@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and environment files
+.vscode/
+.idea/
+.env
+.env.*
+
+# Downloaded data and generated reports
+data/
+reports/
+runs/
+checkpoints/
+
+# Keep only the documented pretrained checkpoint
+models/*
+!models/mnist_model.pth
+*.pt
+*.pth
+*.onnx
+!models/mnist_model.pth
+
+# Operating system
+.DS_Store
+Thumbs.db
